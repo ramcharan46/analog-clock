@@ -1,4 +1,4 @@
-# Analog Clock
+# Analog Clock — PRO-C42
 
 A p5.js clock that maps the browser’s current local hours, minutes and seconds to rotating colored hands and arcs. The sketch redraws continuously.
 
